@@ -2,7 +2,8 @@
 # node-patch は上流で 3.23 が廃止されたため、3.22 に最も近い alpine3.24 を使う（2026-12-09 公開、amd64/arm64 とも NODE_VERSION=24.24.0）。
 FROM node:24.24.0-alpine3.24@sha256:0a86784c21bbebb1d901d01fcfb06659da580c0d7e81a712d93e4fa2fb3a89f0 AS node-patch
 
-FROM n8nio/n8n:1.123.47
+# n8n 本体も digest で固定する（タグの差し替え・共有 dind のキャッシュ汚染で、レビューしていないイメージが使われないように。PRJ-3-3286）
+FROM n8nio/n8n:1.123.47@sha256:b4f2caf56d0ed73b007b4d569c6753f6c7eab80ec287ecdd0defcbfb648b7744
 
 USER root
 
