@@ -49,7 +49,8 @@ export class ReportFlow implements INodeType {
 		subtitle:
 			'={{($parameter["resource"] === "design" ? "Template" : $parameter["resource"] === "pdf" ? "PDF" : $parameter["resource"]) + ": " + $parameter["operation"]}}',
 		description: 'Stop re-entering the same data into every document. Connect your workflow data to Re:port Flow templates and generate invoices, contracts, and reports as PDFs automatically.',
-		documentationUrl: 'https://lp.re-port-flow.com',
+		documentationUrl:
+			'https://lp.re-port-flow.com/?utm_source=n8n&utm_medium=referral&utm_campaign=integration&utm_content=node',
 		defaults: {
 			name: 'ReportFlow',
 		},
