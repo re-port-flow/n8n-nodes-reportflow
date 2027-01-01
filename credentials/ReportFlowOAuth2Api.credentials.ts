@@ -5,7 +5,8 @@ export class ReportFlowOAuth2Api implements ICredentialType {
 	extends = ['oAuth2Api'];
 	displayName = 'ReportFlow OAuth2 API';
 	icon: Icon = 'file:../nodes/ReportFlow/reportflow.svg';
-	documentationUrl = 'https://doc.re-port-flow.com';
+	documentationUrl =
+		'https://doc.re-port-flow.com/?utm_source=n8n&utm_medium=referral&utm_campaign=integration&utm_content=credential';
 	properties: INodeProperties[] = [
 		{
 			displayName: 'Grant Type',

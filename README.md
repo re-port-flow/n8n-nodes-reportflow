@@ -1,8 +1,8 @@
 # n8n-nodes-reportflow
 
-This is an n8n community node for [ReportFlow](https://re-port-flow.com) — a PDF generation API that creates PDFs from templates.
+This is an n8n community node for [ReportFlow](https://re-port-flow.com/?utm_source=n8n&utm_medium=referral&utm_campaign=integration&utm_content=readme) — a PDF generation API that creates PDFs from templates.
 
-[ReportFlow](https://re-port-flow.com) is a PDF form generation API. Design templates in the visual editor, then generate PDFs via API by passing parameters.
+[ReportFlow](https://re-port-flow.com/?utm_source=n8n&utm_medium=referral&utm_campaign=integration&utm_content=readme) is a PDF form generation API. Design templates in the visual editor, then generate PDFs via API by passing parameters.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
 
@@ -63,7 +63,7 @@ Use **Template** → **Get Parameters** first to see what parameters your templa
 
 ## Resources
 
-* [ReportFlow API Documentation](https://doc.re-port-flow.com)
+* [ReportFlow API Documentation](https://doc.re-port-flow.com/?utm_source=n8n&utm_medium=referral&utm_campaign=integration&utm_content=readme)
 * [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/community-nodes/)
 * [Postman Collection](https://www.postman.com/mone-pla/reportflow)
 
